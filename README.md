@@ -9,3 +9,6 @@
 لأي مشاريع لغوية برمجية قادمة لي أو لغيري 
 
 
+--------------------------------
+
+This repository contains a database of 90,000 Arabic words derived from the *Taj al-Arus*—a lexicon that incorporates the contents of *al-Qamus al-Muhit*. As a relatively late-era work, the *Taj al-Arus* is the most comprehensive Arabic dictionary, encompassing the entirety of the Arabic language as it had developed up to the time of the author’s writing. The author was the eminent linguist Abu al-Fayd Muhammad Murtada al-Husayni al-Zabidi (1145–1205 AH / 1732–1790 AD)—a scholar of Indian birth, Iraqi ancestry, and a long-time resident of Egypt, where he taught, worked, and eventually passed away. His magnum opus, *Taj al-Arus min Jawahir al-Qamus*, stands as the largest and most exhaustive Arabic dictionary in the classical tradition. I hope this resource proves useful to scholars, software developers, and students alike; I have structured it to serve as a foundational database for future linguistic software projects—whether my own or those of others.
